@@ -3,6 +3,7 @@ name: main
 on:
   schedule:
     - cron: '42 7 * * *'
+  workflow_dispatch:
 
 jobs:
   update:
